@@ -32,6 +32,9 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.4.0
         version: 5.4.0(react-hook-form@7.80.0(react@19.2.7))
+      '@huyab/analytics':
+        specifier: github:nguyenhuy158/kit#a59f9af4c81eab02e84989c3550dd535825fd7ac&path:packages/analytics
+        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/a59f9af4c81eab02e84989c3550dd535825fd7ac#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))
       '@libsql/client':
         specifier: ^0.18.0
         version: 0.18.0
@@ -1624,6 +1627,15 @@ packages:
     resolution: {integrity: sha512-EIsqr/t/qbinPIhGjMdtvutIN1Kk4uwbROE9/UQ93CAVGR7GkA7Y92+fX80OzXi/OB67jVFYwKGO1WzkxmkFZw==}
     peerDependencies:
       react-hook-form: ^7.55.0
+
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/a59f9af4c81eab02e84989c3550dd535825fd7ac#path:packages/analytics':
+    resolution: {gitHosted: true, path: packages/analytics, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/a59f9af4c81eab02e84989c3550dd535825fd7ac}
+    version: 0.1.0
+    peerDependencies:
+      posthog-js: ^1
+    peerDependenciesMeta:
+      posthog-js:
+        optional: true
 
   '@huyab/config@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/config':
     resolution: {gitHosted: true, integrity: sha512-WqOvi2mfcB25roBma1epn7KAdWNLkA1O9pC2XDesQeqkjdzZxltmlkB82xqdAXh8ExQYL8tsMNwSaAunVNMgnw==, path: packages/config, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a}
@@ -6117,6 +6129,10 @@ snapshots:
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.80.0(react@19.2.7)
+
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/a59f9af4c81eab02e84989c3550dd535825fd7ac#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))':
+    optionalDependencies:
+      posthog-js: 1.450.1(@types/react@19.2.17)(react@19.2.7)
 
   '@huyab/config@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/config': {}
 

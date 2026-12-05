@@ -19,7 +19,7 @@ vi.mock("./core/container", () => ({
 vi.mock("./adapters/browser/http-game-api", () => ({
   createHttpGameApi: mocks.createHttpGameApi,
 }));
-vi.mock("./adapters/browser/analytics", () => ({
+vi.mock("@huyab/analytics", () => ({
   initAnalytics: mocks.initAnalytics,
 }));
 vi.mock("./adapters/browser/vietqr", () => ({
