@@ -33,8 +33,8 @@ importers:
         specifier: ^5.4.0
         version: 5.4.0(react-hook-form@7.80.0(react@19.2.7))
       '@huyab/analytics':
-        specifier: github:nguyenhuy158/kit#v0.6.1&path:packages/analytics
-        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/100bd4c4419681893a663979628fbd738a8f979c#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))
+        specifier: github:nguyenhuy158/kit#v0.6.2&path:packages/analytics
+        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/b1908a7a9ea3fdf9a5e4580a8f68ac1d2b94a356#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))
       '@libsql/client':
         specifier: ^0.18.0
         version: 0.18.0
@@ -1628,9 +1628,9 @@ packages:
     peerDependencies:
       react-hook-form: ^7.55.0
 
-  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/100bd4c4419681893a663979628fbd738a8f979c#path:packages/analytics':
-    resolution: {gitHosted: true, integrity: sha512-ni5RWqkBTxsO5r7xUIqH0+fYF8B4V/lkEdTjeuXikkVgiAof2spXkd+hCbA304YRvuj3Ly88YEZWqypqTZ8BGQ==, path: packages/analytics, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/100bd4c4419681893a663979628fbd738a8f979c}
-    version: 0.1.1
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/b1908a7a9ea3fdf9a5e4580a8f68ac1d2b94a356#path:packages/analytics':
+    resolution: {gitHosted: true, integrity: sha512-HDaPRO8St2DQUgeO4QBHWWAtuxbXnj1k1moOtCwjJDIVWs0xumEwxUFtMUh5KLUPHN/PsX7QSHb4USwI2QSB8w==, path: packages/analytics, tarball: https://codeload.github.com/nguyenhuy158/kit/tar.gz/b1908a7a9ea3fdf9a5e4580a8f68ac1d2b94a356}
+    version: 0.1.2
     peerDependencies:
       posthog-js: ^1
     peerDependenciesMeta:
@@ -6130,7 +6130,7 @@ snapshots:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.80.0(react@19.2.7)
 
-  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/100bd4c4419681893a663979628fbd738a8f979c#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))':
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/b1908a7a9ea3fdf9a5e4580a8f68ac1d2b94a356#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))':
     optionalDependencies:
       posthog-js: 1.450.1(@types/react@19.2.17)(react@19.2.7)
 

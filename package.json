@@ -37,7 +37,7 @@
     "@dnd-kit/utilities": "3.2.2",
     "@formkit/auto-animate": "^0.10.2",
     "@hookform/resolvers": "^5.4.0",
-    "@huyab/analytics": "github:nguyenhuy158/kit#v0.6.1&path:packages/analytics",
+    "@huyab/analytics": "github:nguyenhuy158/kit#v0.6.2&path:packages/analytics",
     "@libsql/client": "^0.18.0",
     "@tailwindcss/vite": "^4.0.0",
     "@tanstack/react-query": "^5.101.2",
