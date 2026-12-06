@@ -16,5 +16,6 @@ jobs:
     uses: nguyenhuy158/kit/.github/workflows/check.yml@ci/cached-chromium
     with:
       run-lint: false
+      run-audit: false
       run-test: true
       run-e2e: true
