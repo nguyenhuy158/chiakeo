@@ -65,7 +65,12 @@ describe("GET /api/session", () => {
     resolveUserId.mockResolvedValue("display");
     const response = await app.request("/api/session", undefined, env);
     expect(await response.json()).toEqual({
-      user: { id: "display", name: "Screen Name", image: "avatar.png" },
+      user: {
+        id: "display",
+        name: "Screen Name",
+        email: "display@example.test",
+        image: "avatar.png",
+      },
     });
   });
 
@@ -73,7 +78,12 @@ describe("GET /api/session", () => {
     resolveUserId.mockResolvedValue("fallback");
     const response = await app.request("/api/session", undefined, env);
     expect(await response.json()).toEqual({
-      user: { id: "fallback", name: "Real Name", image: null },
+      user: {
+        id: "fallback",
+        name: "Real Name",
+        email: "fallback@example.test",
+        image: null,
+      },
     });
   });
 });
