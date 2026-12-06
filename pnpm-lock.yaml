@@ -34,7 +34,7 @@ importers:
         version: 5.4.0(react-hook-form@7.80.0(react@19.2.7))
       '@huyab/analytics':
         specifier: github:nguyenhuy158/kit#v0.6.6&path:packages/analytics
-        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))
+        version: https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.457.11(@types/react@19.2.17)(react@19.2.7))
       '@libsql/client':
         specifier: ^0.18.0
         version: 0.18.0
@@ -66,8 +66,8 @@ importers:
         specifier: ^0.468.0
         version: 0.468.0(react@19.2.7)
       posthog-js:
-        specifier: ^1.450.1
-        version: 1.450.1(@types/react@19.2.17)(react@19.2.7)
+        specifier: ^1.457.11
+        version: 1.457.11(@types/react@19.2.17)(react@19.2.7)
       react:
         specifier: ^19.0.0
         version: 19.2.7
@@ -1936,14 +1936,14 @@ packages:
   '@poppinss/exception@1.2.3':
     resolution: {integrity: sha512-dCED+QRChTVatE9ibtoaxc+WkdzOSjYTKi/+uacHWIsfodVfpsueo3+DKpgU5Px8qXjgmXkSvhXvSCz3fnP9lw==}
 
-  '@posthog/browser-common@0.12.0':
-    resolution: {integrity: sha512-P1CubrDp1xwYi2DQxjzJITEeMJpZ7qYcbHuhtXLHgkG8bE6gLy0JwkykjRtEFbElvJNbHQO1jQi7Cbb3JyazNw==}
+  '@posthog/browser-common@0.15.5':
+    resolution: {integrity: sha512-Dvh6Tr4mHyGxHr7DYjvrJA1tdMx2Eg2SZplzTzAtslLWuU3+/AjE1xUs6EVCeEO19OPQtG7C7P18p2kSCgILUA==}
 
-  '@posthog/core@1.69.1':
-    resolution: {integrity: sha512-36hlJRZlVh5d+yBOmqObT162SrqNes9yY4x4wLDXVSu5Dzdt19KNxQ136cd37+U0yABZVx7ehjtWslyn1iG+0Q==}
+  '@posthog/core@1.71.5':
+    resolution: {integrity: sha512-Pb4naVWUO6EwdlB1PkBp0sQxQVCTFPCYD1uHIktlIOWbsiwxz85KyHjrGMaj80evf6H4dC7IJXXMQMXi0jInSQ==}
 
-  '@posthog/types@1.425.1':
-    resolution: {integrity: sha512-mh7jyQ5lN+XCeOnMdYkBEFtO/G0TxeLOKTWNH6E6OZjxS4nVM0Tb2xQt+FG5DCFM9qzL2HmuX6A793TwlJVDvw==}
+  '@posthog/types@1.428.1':
+    resolution: {integrity: sha512-Aq35UVDX/fUIlsfIYtau18Rn10ZCcNy9fEwkED6GfsvCjYn+VGE1EtXj/qZN+3RmBkltBxRAzNw2XTXgxuXD7Q==}
 
   '@rolldown/pluginutils@1.0.0-rc.3':
     resolution: {integrity: sha512-eybk3TjzzzV97Dlj5c+XrBFW57eTNhzod66y9HrBlzJ6NsCrWCp/2kaPS3K9wJmurBC0Tdw4yPjXKZqlznim3Q==}
@@ -3950,8 +3950,8 @@ packages:
     resolution: {integrity: sha512-vuwillviilfKZsg0VGj5R/YwwcHx4SLsIOI/7K6mQkWx+l5cUHTjj5g0AasTBcyXsbfTgrwsUNmVUb5xVwyPwg==}
     engines: {node: ^10 || ^12 || >=14}
 
-  posthog-js@1.450.1:
-    resolution: {integrity: sha512-Fp4BMRTyajprDouZ9883K53CD9pY4MaGVKkC5c7crgm7jtlUhq4UNsOVpVnPPdw/Zz/su6OarpXbAIDvHhLXHg==}
+  posthog-js@1.457.11:
+    resolution: {integrity: sha512-HaNIvdm4eVt1DYwQ7HsBcPNncLqR/w+yzL9RorWSGzxQI/cQ+09x91tacTSNK9idpQdIPS5CO08R6dMxXC10wg==}
     peerDependencies:
       '@types/react': '>=16.8.0'
       react: '>=16.8.0'
@@ -6130,9 +6130,9 @@ snapshots:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.80.0(react@19.2.7)
 
-  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7))':
+  '@huyab/analytics@https://codeload.github.com/nguyenhuy158/kit/tar.gz/85c00cd175ae3b7cc013622570fcdf60a5a02952#path:packages/analytics(posthog-js@1.457.11(@types/react@19.2.17)(react@19.2.7))':
     optionalDependencies:
-      posthog-js: 1.450.1(@types/react@19.2.17)(react@19.2.7)
+      posthog-js: 1.457.11(@types/react@19.2.17)(react@19.2.7)
 
   '@huyab/config@https://codeload.github.com/nguyenhuy158/kit/tar.gz/1470af6bdda0ca1db5525dcf3b212edef7dc7c4a#path:packages/config': {}
 
@@ -6367,20 +6367,21 @@ snapshots:
 
   '@poppinss/exception@1.2.3': {}
 
-  '@posthog/browser-common@0.12.0':
+  '@posthog/browser-common@0.15.5':
     dependencies:
-      '@posthog/core': 1.69.1
-      '@posthog/types': 1.425.1
+      '@posthog/core': 1.71.5
+      '@posthog/types': 1.428.1
       dompurify: 3.4.18
+      fflate: 0.4.9
       preact: 10.29.8
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@posthog/core@1.69.1':
+  '@posthog/core@1.71.5':
     dependencies:
-      '@posthog/types': 1.425.1
+      '@posthog/types': 1.428.1
 
-  '@posthog/types@1.425.1': {}
+  '@posthog/types@1.428.1': {}
 
   '@rolldown/pluginutils@1.0.0-rc.3': {}
 
@@ -8457,11 +8458,11 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.1
 
-  posthog-js@1.450.1(@types/react@19.2.17)(react@19.2.7):
+  posthog-js@1.457.11(@types/react@19.2.17)(react@19.2.7):
     dependencies:
-      '@posthog/browser-common': 0.12.0
-      '@posthog/core': 1.69.1
-      '@posthog/types': 1.425.1
+      '@posthog/browser-common': 0.15.5
+      '@posthog/core': 1.71.5
+      '@posthog/types': 1.428.1
       core-js: 3.51.0
       dompurify: 3.4.18
       fflate: 0.4.9
