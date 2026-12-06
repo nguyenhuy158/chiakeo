@@ -1,3 +1,4 @@
+import { resetUser } from "@huyab/analytics";
 import { Link, Navigate, Outlet, useNavigate } from "@tanstack/react-router";
 import {
   BookUser,
@@ -57,6 +58,7 @@ export function AppLayout() {
     // Bo qua loi cua signOut — nguoi dang nhap bang SSO khong co session nao de
     // xoa, va du sao cung sap roi khoi trang.
     await authClient.signOut().catch(() => undefined);
+    void resetUser();
 
     const response = await fetch(`${API_BASE}/api/session`, {
       credentials: "include",

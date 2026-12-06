@@ -26,6 +26,7 @@ sessionRouter.get("/session", async (c) => {
     .select({
       id: schema.user.id,
       name: schema.user.name,
+      email: schema.user.email,
       image: schema.user.image,
       displayUsername: schema.user.displayUsername,
     })
@@ -40,6 +41,7 @@ sessionRouter.get("/session", async (c) => {
     user: {
       id: user.id,
       name: user.displayUsername || user.name,
+      email: user.email,
       image: user.image,
     },
   });

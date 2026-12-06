@@ -4,10 +4,17 @@
 // cookie SSO se bi coi la chua dang nhap va bi da ve /login vo han. Hook nay
 // hoi `/api/session` — noi backend da gop hai duong lai.
 
+import { identifyUser } from "@huyab/analytics";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useEffect } from "react";
 import { API_BASE } from "../browser/http-game-api";
 
-export type SessionUser = { id: string; name: string; image: string | null };
+export type SessionUser = {
+  id: string;
+  name: string;
+  email: string;
+  image: string | null;
+};
 
 export const sessionKeys = { all: ["session"] as const };
 
@@ -26,7 +33,13 @@ export function useAppSession() {
     staleTime: 30_000,
   });
 
-  return { user: query.data?.user || null, isPending: query.isPending };
+  const user = query.data?.user || null;
+
+  useEffect(() => {
+    if (user) void identifyUser(user);
+  }, [user]);
+
+  return { user, isPending: query.isPending };
 }
 
 /** Doi ten hien thi cua chinh minh; ghi luon vao cache session sau khi luu. */
